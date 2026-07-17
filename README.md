@@ -1,10 +1,3 @@
-<a href="https://github.com/Tejesh135/Tejesh135">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejesh135/Tejesh135/main/dark.svg">
-    <img alt="GitHub Profile README" src="https://raw.githubusercontent.com/Tejesh135/Tejesh135/main/light.svg">
-  </picture>
-</a>
-
 <h1 align="center">Hi 👋, I'm Poola Tejesh</h1>
 
 <h3 align="center">
